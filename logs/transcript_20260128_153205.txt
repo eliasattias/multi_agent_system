@@ -1,0 +1,19 @@
+Conversation Transcript
+Room: https://eliasatt.daily.co/QPEQCoYkpVSrXeHXqMT5
+Started: 2026-01-28 15:32:14
+============================================================
+
+[15:32:21] John: Hi there, welcome! How can I assist you today?
+[15:32:23] Bob: Hello there! How are you doing today?
+[15:32:27] USER (heard by Bob): Hi there. Welcome. How can I assist you today?
+[15:32:27] Bob: Hi there. Welcome How can I help Hello! Hello John, could How are you you all please doing help today? me with a few questions about my bank account?
+[15:32:30] USER (heard by John): There. How are you doing today?
+[15:32:45] USER (heard by John): Hello, John. Could you please help me with a few about my bank account? Hello. How are you all doing today? I'm here with my banker, John,
+[15:32:54] Bob: I'm here with my banker, John, to discuss a few questions about my bank account. John, could you please provide me with the current balance in my savings account? How can I assist you today? Thank you! I'm doing well, thank you. I have a few questions about my bank account that I'd like to ask John, my banker. Whenever you're ready, John, I can proceed with my questions.
+[15:32:54] USER (heard by John): Few questions about my bank account. John,
+[15:33:05] John: Few questions about my bank account. John, Hello! I'm doing well, thank you for asking. How can I assist you with your bank account questions today? Feel free to ask, and I'll do my best to help you out.
+[15:33:15] USER (heard by John): Thank you. I'm doing
+[15:33:25] USER (heard by Bob): 
+[15:33:32] USER (heard by John): I have a few questions about my bank account I'd like to ask John. On my bank Whenever you're ready, John, I can proceed with my questions.
+[15:33:37] USER (heard by Bob): How can I assist you with your bank account? Account question? Feel free to ask.
+[15:33:40] John: Thank you for waiting. I'm ready to assist you with your questions about your bank account. Please go ahead and ask away, and I'll do my best to provide you with the information you need.

@@ -1,0 +1,9 @@
+Conversation Transcript
+Room: https://eliasatt.daily.co/QPEQCoYkpVSrXeHXqMT5
+Started: 2026-01-28 16:29:15
+============================================================
+
+[16:29:27] John: Hello! How can I assist you today?
+[16:29:31] HEARD (by Bob): Hello. How can I assist you today?
+[16:29:35] John: Hello! How can I assist you today?
+[16:29:38] HEARD (by Bob): Hello. How can I assist you today?

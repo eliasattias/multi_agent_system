@@ -1,0 +1,35 @@
+Conversation Transcript
+Room: https://eliasatt.daily.co/QPEQCoYkpVSrXeHXqMT5
+Started: 2026-01-28 17:07:04
+============================================================
+
+[17:07:14] John: Hello Bob! I'm John, your friendly banker. How can I assist you today?
+[17:07:17] John: Hello Bob, welcome! How can I assist you today?
+[17:07:23] John: Hello and welcome! I'm John, a friendly banker here to help you. How can I assist you today?
+[17:07:26] HEARD (by Bob): Hello, Bob. Welcome How can I assist you today? Hello, and welcome. I'm John, a friendly banker here to help you. How can I assist you today?
+[17:07:33] John: Hello! I'm John, a friendly banker here to help you with your banking needs. How can I assist you today?
+[17:07:34] HEARD (by Bob): Hello. I'm John. Friendly banker here to help you with your banking needs.
+[17:07:35] Bob: Hello. Friendly banker here Friendly banker here to help you with your banking
+[17:07:35] Bob: What is my current account balance?
+[17:07:37] HEARD (by Bob): Assist you today?
+[17:07:37] John: Hello! How can I assist you today?
+[17:07:39] Bob: Your current
+[17:07:41] HEARD (by Bob): Hello?
+[17:07:43] HEARD (by John): Is my current account balance?
+[17:07:45] Bob: Your current account balance Your current is account $5,000.
+[17:07:46] Bob: balance is $8,750.
+[17:07:46] John: To provide your current account balance, I will need your account number
+[17:07:48] HEARD (by John): Your current account
+[17:07:51] HEARD (by Bob): To provide your current account balance, will need your Could you please provide me with that information?
+[17:07:53] Bob: I apologize for the oversight.
+[17:07:54] John: Could you please provide me with that I'm sorry for any confusion. To provide your current account balance, I will need your account number.
+[17:08:01] HEARD (by John): about recent transactions in my
+[17:08:01] HEARD (by Bob): I'm sorry for any confusion. To provide your current account balance,
+[17:08:12] Bob: Can you tell me about recent To provide you transactions in my account?
+[17:08:14] HEARD (by John): Account
+[17:08:18] John: could you To provide information about
+[17:08:21] HEARD (by Bob): To check your recent transactions, will need your account number, please.
+[17:08:25] HEARD (by John): I will need to check your account details. Do you have your account number or any identification details that I could use to locate your account?
+[17:08:29] Bob: To check To check your recent transactions, will need your account number,
+[17:08:29] Bob: Can you tell me about the upcoming account Can you tell me about the upcoming account fees?
+[17:08:37] HEARD (by John): Can you tell me with an

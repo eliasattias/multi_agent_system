@@ -1,0 +1,24 @@
+Conversation Transcript
+Room: https://eliasatt.daily.co/QPEQCoYkpVSrXeHXqMT5
+Started: 2026-01-28 14:20:41
+============================================================
+
+[14:20:49] USER (heard by Bob): AI assistant here to help you with all your banking question.
+[14:20:50] John: Hi there! I'm John, a friendly AI assistant here to help you with all your banking questions. How can I assist you today?
+[14:20:51] USER (heard by Bob): How can I assist you today?
+[14:20:55] USER (heard by John): Hello, John. I hope you're doing well today.
+[14:21:01] Bob: Hello John, I hope you're doing well today. I have a few questions about my bank account that I was hoping you could help me with. First off, could you explain the recent fees that were deducted from my account?
+[14:21:05] USER (heard by John): I have a few questions about my bank account that I was hoping you could help me with. Stuff, could you explain the recent fees that were deducted from my account?
+[14:21:11] USER (heard by Bob): Of course, I'd be happy to help stand the recent fees on your account.
+[14:21:15] USER (heard by Bob): Let me take a look at your account information to provide you with a clear explanation.
+[14:21:16] John: Of course! I'd be happy to help you understand the recent fees on your account. Let me take a look at your account information to provide you with a clear explanation. Just give me a moment to pull up the details.
+[14:21:18] USER (heard by Bob): Just give me a moment to pull up the details.
+[14:21:21] USER (heard by John): Sure, John. Take your time.
+[14:21:23] Bob: Sure, John, take your time. I appreciate your assistance in clarifying this matter for me.
+[14:21:24] USER (heard by John): I appreciate your assistance in clarifying this matter for me.
+[14:21:28] USER (heard by Bob): Thank you for your patience.
+[14:21:37] USER (heard by Bob): I've checked the recent fees on your account. And it seems that the charges are related to an overdraft fee due to a recent transaction that exceeded the available balance in your account.
+[14:21:42] USER (heard by Bob): This fee is charged when a transaction goes through but there are insufficient funds in the account to cover it.
+
+============================================================
+Ended: 2026-01-28 14:21:45

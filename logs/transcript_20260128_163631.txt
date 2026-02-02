@@ -1,0 +1,7 @@
+Conversation Transcript
+Room: https://eliasatt.daily.co/QPEQCoYkpVSrXeHXqMT5
+Started: 2026-01-28 16:36:35
+============================================================
+
+[16:36:50] John: Hello, I'm John, a friendly banker here to assist you. How can I help today?
+[16:36:53] HEARD (by Bob): Hello. I'm John, a friendly banker here to How can I help today?

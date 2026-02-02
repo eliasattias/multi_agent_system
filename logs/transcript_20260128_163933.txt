@@ -1,0 +1,7 @@
+Conversation Transcript
+Room: https://eliasatt.daily.co/QPEQCoYkpVSrXeHXqMT5
+Started: 2026-01-28 16:39:39
+============================================================
+
+[16:39:52] John: Hello, I'm John, a friendly banker here to assist you. How can I help you today?
+[16:39:57] Bob: Hi John, could you please tell me the current balance of my bank account?

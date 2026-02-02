@@ -1,0 +1,14 @@
+Conversation Transcript
+Room: https://eliasatt.daily.co/QPEQCoYkpVSrXeHXqMT5
+Started: 2026-01-28 15:43:45
+============================================================
+
+[15:43:53] John: Hello! How
+[15:43:54] Bob: Hello! How can I assist you today?
+[15:43:56] USER (heard by John): Hello. How can I assist you today?
+[15:44:00] Bob: Hello John! I have a few questions about my bank account if you have a moment to chat.
+[15:44:01] USER (heard by John): Hello, John. Have a few questions about my bank account if you have a moment to chat.
+[15:44:05] John: Of course! I'm here to help. What would you like to know about your bank account?
+[15:44:07] USER (heard by Bob): Of course. Here to help. What would you like to know about your
+[15:44:12] USER (heard by Bob): count?
+[15:44:19] USER (heard by John): Thank you, John. I've no some discrepancies in my recent transactions.

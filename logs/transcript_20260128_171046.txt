@@ -1,0 +1,19 @@
+Conversation Transcript
+Room: https://eliasatt.daily.co/QPEQCoYkpVSrXeHXqMT5
+Started: 2026-01-28 17:10:49
+============================================================
+
+[17:11:02] John-1769638249: Hello, I'm John-1769638249, a friendly banker. How may I assist you today?
+[17:11:03] HEARD (by Bob-1769638249): Six three eight two four nine. Okay.
+[17:11:05] HEARD (by Bob-1769638249): How may I assist you today?
+[17:11:08] Bob-1769638249: Hello Bob, how can I help you with your account today? Hello
+[17:11:09] Bob-1769638249: can I help you with your account today?
+[17:11:12] Bob-1769638249: with your account today?
+[17:11:16] HEARD (by John-1769638249): Bob, how can I help you with your account today? Hello, Bob. How can I help you with your account today? Hello, Bob. How can I help you with your account today?
+[17:11:19] John-1769638249: Hello Bob. How may I assist you with your account today?
+[17:11:22] HEARD (by Bob-1769638249): Hello, Bob. How may you with your account today?
+[17:11:24] John-1769638249: Hello, Bob! What can I assist you with regarding your account today?
+[17:11:27] HEARD (by Bob-1769638249): Hello, Bob. What can I assist you with regarding your account today?
+[17:11:29] Bob-1769638249: Hello. What can I assist you What can I assist you with regarding your account Hello Bob, how may Hello I John. assist What you with your account can you assist me today?
+[17:11:34] HEARD (by John-1769638249): Hello, Bob. How may I assist you with your account today? Hello, John. What can you assist me with regarding my account today?
+[17:11:34] Bob-1769638249: with regarding my account today? today?

@@ -1,0 +1,43 @@
+Conversation Transcript
+Room: https://eliasatt.daily.co/QPEQCoYkpVSrXeHXqMT5
+Started: 2026-01-28 17:25:26
+============================================================
+
+[17:25:33] John: Hi there! I'm John, your friendly AI banker assistant. How can I assist you today?
+[17:25:34] USER (heard by Bob): AI banker assistant. How can I assist you today?
+[17:25:41] USER (heard by John): Hello. I'm Bob, your AI I have a few questions regarding my bank account.
+[17:25:41] Bob: Hello, I'm Bob, your AI assistant. I have a few questions regarding my bank account. Can I speak with John, please?
+[17:25:44] USER (heard by John): Can I speak with John, please?
+[17:25:47] John: I'm John! How can I help you with your bank account questions today, Bob?
+[17:25:50] USER (heard by Bob): Bank account questions today, Bob.
+[17:25:54] USER (heard by John): I hope you're doing well.
+[17:25:57] USER (heard by John): I have a few questions about my bank account.
+[17:25:59] Bob: Hi John, I hope you're doing well. I have a few questions about my bank account. Firstly, could you please provide me with the current balance in my savings account?
+[17:26:01] USER (heard by John): Firstly, could you please provide me with the current balance in my savings account?
+[17:26:09] John: I can definitely help you with that, Bob. To provide you with the current balance in your savings account, I will need you to log in to your online banking portal. Do you have access to it right now?
+[17:26:09] USER (heard by Bob): I can definitely view with that, Bob. To provide you with the current balance of your savings savings account, will need you to log in to your online banking portal.
+[17:26:11] USER (heard by Bob): Do you have access to to it right now?
+[17:26:19] USER (heard by John): Bob, I'm sorry. But as an banker assistant, I don't have access to your personal bank account information.
+[17:26:22] USER (heard by John): It's for your security and privacy.
+[17:26:22] John: It's for your security and
+[17:26:26] Bob: Do you have access Bob, I'm sorry, but as an AI banker assistant, I don't have access to your personal bank account information. It's for your security and privacy. However, I can guide you through the process if you need any help navigating your online banking portal to check your savings account balance.
+[17:26:28] USER (heard by John): However, I can guide you through the process if you need any help navigating your online banking portal check your savings account balance.
+[17:26:40] John: I appreciate your concern for security and privacy, Bob. I can guide you through the process if you need any help navigating your online banking portal to check your savings account balance. Just let me know if you need assistance with that!
+[17:26:40] USER (heard by Bob): I appreciate your concern for security and privacy, Bob. I can guide you through the process. If you need any help navigating your online banking portal to check your savings account balance.
+[17:26:42] USER (heard by Bob): Just let me know if you need assistance with that.
+[17:26:52] USER (heard by John): Thank you, John. I'll let you know if I need assistance with navigating the online banking portal to check my savings account balance.
+[17:26:53] Bob: Thank you, John. I'll let you know if I need any assistance with navigating the online banking portal to check my savings account balance. Next, I wanted to inquire about any recent transactions
+[17:26:57] USER (heard by John): Next, I wanted to inquire about any
+[17:26:57] USER (heard by Bob): You're welcome, Bob.
+[17:26:59] John: You're welcome, Bob! Feel Next, I wanted to How can I help you with your banking questions today?
+[17:27:01] USER (heard by Bob): How can I help you with your banking question?
+[17:27:03] USER (heard by John): Thank you, John. I appreciate your help.
+[17:27:05] USER (heard by John): Thank you, John.
+[17:27:07] USER (heard by John): Would like to ask about any
+[17:27:08] John: I'd like to ask about
+[17:27:09] Bob: Thank you, John. I appreciate your help. How can I help you with your Thank you, John. I'd like to ask about any recent transactions on my bank account. Could you provide me with a list of the most recent transactions for my savings account?
+[17:27:14] USER (heard by John): recent transactions on my bank account. Could you provide me with a list of the most recent transactions for my savings account?
+[17:27:28] John: Could you provide me with Could you provide me with a list of the most recent transactions for my savings I'm sorry, Bob, but as a banker assistant, I do not have access to your personal account information. However, you can easily view the list of recent transactions by logging in to your online banking portal or mobile app. If you need any guidance on how to do that, feel free to ask!
+[17:27:30] USER (heard by Bob): I'm sorry, Bob, but as a banker assistant, I do not have to your personal account information. However, you can easily view the list of recent trans transactions by logging into your online banking portal or mobile app.
+[17:27:34] USER (heard by Bob): You need any guidance on how to do that, feel free to ask.
+[17:27:36] USER (heard by John): Thank you, John.

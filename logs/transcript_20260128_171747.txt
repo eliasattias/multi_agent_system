@@ -1,0 +1,7 @@
+Conversation Transcript
+Room: https://eliasatt.daily.co/QPEQCoYkpVSrXeHXqMT5
+Started: 2026-01-28 17:17:50
+============================================================
+
+[17:17:59] John: Hello there! I'm John, your friendly AI banking assistant. How can I assist you today?
+[17:17:59] Bob: Hello, I'm Bob, your AI assistant. How can I assist you today?

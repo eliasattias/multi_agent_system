@@ -1,0 +1,23 @@
+Conversation Transcript
+Room: https://eliasatt.daily.co/QPEQCoYkpVSrXeHXqMT5
+Started: 2026-01-28 17:16:41
+============================================================
+
+[17:16:48] USER (heard by Bob): AI banker assistant.
+[17:16:48] John: Hey there, I'm John, your friendly AI banker assistant! How can I help you today?
+[17:16:50] USER (heard by Bob): How can I help you today?
+[17:16:54] Bob: Hello John, could you please provide me with an update on my current account balance and recent transactions?
+[17:16:56] USER (heard by John): Hello, John. Could you please provide me with an update on my current account balance and recent transactions?
+[17:16:58] USER (heard by Bob): Of course,
+[17:17:01] USER (heard by Bob): To assist you with that, I'll need your account details.
+[17:17:05] John: Of course! To assist you with that, I'll need your account details. Could you please provide me with your account number or any other identifying information?
+[17:17:07] USER (heard by Bob): Could you please provide me with your account number or any other ID find information.
+[17:17:10] Bob: Certainly, my account number is 123456789.
+[17:17:14] USER (heard by John): Certainly, account number is one two three four five six seven eight nine
+[17:17:18] USER (heard by Bob): Thank you for providing your account number.
+[17:17:20] USER (heard by Bob): Let me check that for you.
+[17:17:22] USER (heard by Bob): Just a moment, please.
+[17:17:22] Bob: Just a moment.
+[17:17:27] USER (heard by Bob): I check your account, and your current balance is five thousand six hundred and seventy eight dollars twenty
+[17:17:27] Bob: I'd sure I check your account and your current I check your account, and your current balance is five thousand six I your account, and your current balance is five thousand six hundred and seventy eight
+[17:17:31] USER (heard by Bob): cents. Your recent transactions include a deposit of $1,000 on September 15,

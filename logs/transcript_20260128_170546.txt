@@ -1,0 +1,33 @@
+Conversation Transcript
+Room: https://eliasatt.daily.co/QPEQCoYkpVSrXeHXqMT5
+Started: 2026-01-28 17:05:49
+============================================================
+
+[17:06:05] John: Hello, this
+[17:06:05] Bob: Hello John,
+[17:06:07] HEARD (by John): Hello, John.
+[17:06:07] HEARD (by Bob): Hello.
+[17:06:08] John: Hello,
+[17:06:08] Bob: Hello Bob, how
+[17:06:10] HEARD (by Bob): Hello?
+[17:06:10] HEARD (by John): Hello, Bob.
+[17:06:11] John: How can I
+[17:06:11] Bob: Yes Bob,
+[17:06:13] HEARD (by Bob): How can I
+[17:06:13] HEARD (by John): Yes, Bob.
+[17:06:15] John: Oh, I'm sorry for the
+[17:06:17] HEARD (by Bob): Oh, I'm so
+[17:06:17] HEARD (by John): How can I assist you today?
+[17:06:19] John: How can I help you today, Bob?
+[17:06:20] Bob: It seems we are experiencing some technical difficulties.
+[17:06:22] HEARD (by Bob): How can I help you
+[17:06:24] John: Of course, Bob. How can I assist you today?
+[17:06:24] HEARD (by John): It seems we are are experiencing some ton. Can you please tell me what my current account balance is?
+[17:06:26] HEARD (by Bob): Of course, Bob? Can I assist you today?
+[17:06:28] John: I apologize for the inconvenience. To provide
+[17:06:30] HEARD (by Bob): I apologize for the inconvenience.
+[17:06:31] HEARD (by John): Apologies for the confusion.
+[17:06:34] John: and No problem, Bob. Let me some check your current
+[17:06:36] HEARD (by Bob): Some No problem, Bob. Let me
+[17:06:37] HEARD (by John): No problem at all, Bob.
+[17:06:38] Bob: No problem at all, Bob. Let's continue. How can I help you today regarding know your bank how account?

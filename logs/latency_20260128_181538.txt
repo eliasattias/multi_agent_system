@@ -1,0 +1,19 @@
+Latency Metrics
+Room: https://eliasatt.daily.co/QPEQCoYkpVSrXeHXqMT5
+Started: 2026-01-28 18:15:47
+============================================================
+Format: [timestamp] Bot: Response latency = X.XXs
+============================================================
+
+[18:16:01] Bob: Response latency = 6.48s
+[18:16:10] John: Response latency = 6.86s
+[18:16:19] Bob: Response latency = 6.68s
+[18:16:32] John: Response latency = 12.07s
+[18:16:43] Bob: Response latency = 9.76s
+[18:16:55] Bob: Response latency = 0.12s
+[18:16:56] John: Response latency = 11.65s
+[18:17:07] Bob: Response latency = 8.85s
+[18:17:21] John: Response latency = 11.57s
+[18:17:30] Bob: Response latency = 5.89s
+[18:17:39] John: Response latency = 7.20s
+[18:17:43] Bob: Response latency = 1.71s
